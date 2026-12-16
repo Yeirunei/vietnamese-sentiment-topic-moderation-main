@@ -17,7 +17,7 @@ dataset = load_dataset(
     revision="refs/convert/parquet"
 )
 
-# Luu tung tap du lieu thanh CSV
+# Luu tung tapZ du lieu thanh CSV
 for split_name in ["train", "validation", "test"]:
 
     df = dataset[split_name].to_pandas()
