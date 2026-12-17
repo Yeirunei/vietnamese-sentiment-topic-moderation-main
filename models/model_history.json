@@ -1,0 +1,21 @@
+[
+  {
+    "version": 1,
+    "timestamp": "2026-12-17 12:27:47",
+    "feedback_rows": 0,
+    "feedback_weight": 3,
+    "forced": false,
+    "sentiment": {
+      "champion_f1": 0.7124,
+      "challenger_f1": 0.8433,
+      "challenger_acc": 0.8483,
+      "promoted": true
+    },
+    "moderation": {
+      "champion_f1": 0.58,
+      "challenger_f1": 0.6016,
+      "challenger_acc": 0.8299,
+      "promoted": true
+    }
+  }
+]

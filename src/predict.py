@@ -22,6 +22,8 @@ TOPIC_LABELS = {
     3: "Khác"
 }
 
+
+
 MODERATION_DISPLAY = {
     "CLEAN": ("An toàn", "Cho phép hiển thị"),
     "OFFENSIVE": ("Xúc phạm", "Cảnh báo / Cần duyệt"),
@@ -67,6 +69,10 @@ class VietnameseAnalyzer:
             if isinstance(topic_raw, (int, np.integer))
             else str(topic_raw)
         )
+
+        # Dán vào đây (thẳng hàng với topic_label)
+        if topic_conf < 0.45:
+            topic_label = "Khác (Ngoài học tập)"
 
         # 3. Moderation
         mod_raw, mod_conf = self._predict_single(self.moderation_model, cleaned)

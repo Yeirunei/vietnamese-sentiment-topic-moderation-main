@@ -1,0 +1,13 @@
+﻿text,sentiment,domain
+Hôm nay trời đẹp và rất mát mẻ.,2,doi_song
+Mai mình đi làm lúc 8 giờ sáng.,1,doi_song
+Chúc mọi người một ngày vui vẻ và nhiều năng lượng.,2,doi_song
+"Shop giao hàng nhanh, đóng gói cẩn thận, rất đáng tiền.",2,mua_sam
+"Sản phẩm tạm ổn so với giá tiền, giao hơi chậm một chút.",1,mua_sam
+"Áo mặc vừa người, chất vải mát hơn mong đợi.",2,mua_sam
+"Quán này nấu ngon, nhân viên phục vụ dễ thương.",2,am_thuc
+"Món ăn hơi mặn, mong quán điều chỉnh lại gia vị.",1,am_thuc
+"Phim xem cuốn quá, diễn xuất rất tự nhiên.",2,giai_tri
+Pin điện thoại dùng được khoảng 1 ngày là hết.,1,cong_nghe
+"Đồ ngu dốt, làm ăn kiểu gì vậy cút đi.",0,mxh
+"Bọn lừa đảo vô học, biến hết đi cho khuất mắt.",0,mxh
