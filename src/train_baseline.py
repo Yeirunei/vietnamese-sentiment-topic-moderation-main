@@ -63,7 +63,8 @@ def load_vsfc_data() -> tuple[pd.DataFrame, pd.DataFrame]:
 
     sent_df = pd.DataFrame({
         "cleaned_text": train_df["cleaned_text"].astype(str),
-        "sentiment": train_df["sentiment"].apply(lambda v: 2 if int(v) == 2 else 1),
+        # Giữ nguyên nhãn gốc 0=Tiêu cực, 1=Trung tính, 2=Tích cực (không gộp lớp)
+        "sentiment": train_df["sentiment"].astype(int),
         "domain": "hoc_tap_vsfc"
     })
     return sent_df, train_df

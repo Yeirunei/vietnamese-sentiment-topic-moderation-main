@@ -123,7 +123,8 @@ def load_vsfc_sentiment() -> pd.DataFrame:
     df = pd.read_csv(train_path, encoding="utf-8-sig").dropna(subset=["cleaned_text", "sentiment"])
     return pd.DataFrame({
         "cleaned_text": df["cleaned_text"].astype(str),
-        "sentiment": df["sentiment"].apply(lambda v: 2 if int(v) == 2 else 1),
+        # Giữ nguyên nhãn gốc 0=Tiêu cực, 1=Trung tính, 2=Tích cực (không gộp lớp)
+        "sentiment": df["sentiment"].astype(int),
         "domain": "hoc_tap_vsfc"
     })
 

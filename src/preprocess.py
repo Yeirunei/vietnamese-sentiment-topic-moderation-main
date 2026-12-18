@@ -1,5 +1,8 @@
+import json
 import re
 import unicodedata
+from pathlib import Path
+
 from underthesea import word_tokenize
 
 # Chuyển emoji cảm xúc phổ biến thành từ trước khi loại ký tự đặc biệt
@@ -22,24 +25,21 @@ EMOJI_MAP = {
     "😢": " buồn "
 }
 
-# Từ điển chuẩn hóa viết tắt / teencode đa lĩnh vực (học tập, mua sắm, MXH)
-TEENCODE_DICT = {
-    "ko": "không", "k": "không", "kh": "không", "hok": "không", "hong": "không",
-    "dc": "được", "đc": "được", "dx": "được",
-    "gv": "giảng viên", "sv": "sinh viên", "đh": "đại học",
-    "bt": "bình thường", "bth": "bình thường",
-    "ntn": "như thế nào", "vs": "với", "v": "vậy",
-    "r": "rồi", "mk": "mình", "mik": "mình",
-    "mn": "mọi người", "mng": "mọi người",
-    "nma": "nhưng mà", "cx": "cũng", "kbt": "không biết",
-    "j": "gì", "ng": "người", "nx": "nữa", "ktra": "kiểm tra",
-    "tks": "cảm ơn", "thank": "cảm ơn", "thanks": "cảm ơn", "iu": "yêu",
-    "okela": "tốt", "oke": "tốt", "ok": "tốt",
-    "sp": "sản phẩm", "nv": "nhân viên",
-    "ship": "giao hàng", "rep": "trả lời", "ib": "nhắn tin",
-    "sz": "kích cỡ", "đc": "được", "fb": "phản hồi",
-    "xịn": "tốt", "đỉnh": "tuyệt vời"
-}
+# Từ điển chuẩn hóa viết tắt / teencode đa lĩnh vực (học tập, mua sắm, MXH),
+# nạp từ data/teencode_dict.json. Đã rà soát theo hướng dẫn: bỏ "ok"->"tốt"
+# (dễ đẩy câu trung tính sang Tích cực) và "v"->"vậy" (quá mơ hồ); "oke"/"okela"
+# vẫn giữ vì là biến thể mang nghĩa khen rõ ràng hơn.
+_TEENCODE_PATH = Path(__file__).resolve().parent.parent / "data" / "teencode_dict.json"
+
+
+def _load_teencode_dict() -> dict:
+    try:
+        return json.loads(_TEENCODE_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+TEENCODE_DICT = _load_teencode_dict()
 
 
 def clean_and_segment(text: str) -> str:
@@ -71,3 +71,18 @@ def clean_and_segment(text: str) -> str:
 
     # 6. Tách từ tiếng Việt bằng underthesea
     return word_tokenize(text, format="text")
+
+
+def clean_for_visobert(text: str) -> str:
+    """Chuẩn hóa nhẹ cho nhánh ViSoBERT/ViHSD.
+
+    Chỉ chuẩn hóa Unicode NFC, bỏ link và rút gọn khoảng trắng.
+    Giữ nguyên emoji, teencode, tiếng lóng; không tách từ ghép và không xóa
+    ký tự mạng xã hội.
+    """
+    if not isinstance(text, str) or not text.strip():
+        return ""
+
+    text = unicodedata.normalize("NFC", text).strip()
+    text = re.sub(r"http\S+|www\S+", " ", text)
+    return re.sub(r"\s+", " ", text).strip()

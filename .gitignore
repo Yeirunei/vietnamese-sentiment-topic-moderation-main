@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OpenCode / local agent skills (do not commit)
+.agents/
+.opencode/
+runs/
+
+# Tài liệu tham khảo (không commit)
+Huong_dan_chi_tiet_cho_thanh_vien_v2.docx
+Hướng dẫn chi tiết*.pdf
+
+# File huong dan (do not commit)
+Huong_dan_chi_tiet_tung_thanh_vien_De_tai_3.pdf
+Phan_cong_va_huong_dan_De_tai_3.pdf
