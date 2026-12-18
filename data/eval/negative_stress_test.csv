@@ -1,0 +1,163 @@
+﻿text,true_sentiment,source,label_source,cleaned_text
+giáo viên giảng dạy khá nhanh .,0,UIT-VSFC test,gold,giáo_viên giảng_dạy khá nhanh .
+tài liệu cung cấp cho sinh viên trên web của trường còn ít .,0,UIT-VSFC test,gold,tài_liệu cung_cấp cho sinh_viên trên web của trường còn ít .
+"phải hướng dẫn cách thực hành cho sinh viên , hỗ trợ sinh viên khi làm thực hành , thái độ cần thân thiện .",0,UIT-VSFC test,gold,"phải hướng_dẫn cách thực_hành cho sinh_viên , hỗ_trợ sinh_viên khi làm thực_hành , thái_độ cần thân_thiện ."
+"đồ án cuối kỳ thì chấm chéo về "" source code "" giữa các nhóm trong khi tên môn học là "" quản lý dự án công nghệ thông tin "" .",0,UIT-VSFC test,gold,đồ_án cuối kỳ thì chấm chéo về source_code giữa các nhóm trong khi tên môn_học là quản_lý dự_án công_nghệ_thông_tin .
+"giảng viên siết chặt hơn nữa việc báo cáo tiến độ , tránh tình trạng các nhóm bao che cho nhau .",0,UIT-VSFC test,gold,"giảng_viên siết chặt hơn_nữa việc báo_cáo tiến_độ , tránh tình_trạng các nhóm bao_che cho nhau ."
+dành nhiều thời gian trên lớp để chép bài lên bảng .,0,UIT-VSFC test,gold,dành nhiều thời_gian trên lớp để chép bài lên bảng .
+dạy kết hợp với các hoạt động liên quan đến bài học để sinh viên dễ dàng nắm và nhớ kiến thức hơn .,0,UIT-VSFC test,gold,dạy kết_hợp với các hoạt_động liên_quan đến bài_học để sinh_viên dễ_dàng nắm và nhớ kiến_thức hơn .
+tóm lại doubledot cô là giảng viên tệ nhất được học từ năm nhất đến bây giờ .,0,UIT-VSFC test,gold,tóm_lại doubledot cô là giảng_viên tệ nhất được học từ năm nhất đến bây_giờ .
+"hình thức đánh giá môn học theo em là chưa hợp lý vì môn học này đánh giá qua quá nhiều hình thức doubledot thi giữa kỳ , thi cuối kỳ , thực hành , đồ án môn học .",0,UIT-VSFC test,gold,"hình_thức đánh_giá môn_học theo em là chưa hợp_lý vì môn_học này đánh_giá qua quá nhiều hình_thức doubledot thi giữa kỳ , thi cuối kỳ , thực_hành , đồ_án môn_học ."
+giảng viên sử dụng thời gian lên lớp không hiệu quả .,0,UIT-VSFC test,gold,giảng_viên sử_dụng thời_gian lên_lớp không hiệu_quả .
+"không nên đánh giá tập trung vào một bài thi cuối kỳ duy nhất , chia thành nhiều phần doubledot 60% kiến thức ai doubledot trong đó có thể kiểm tra giấy như hiện nay bài tập lớn 40% một đồ án vận dụng trí tuệ nhân tạo ( ai ) bài thi cuối kỳ không đảm bảo đánh giá đúng chất lượng sinh viên doubledot đề thi cho những câu dễ , chỉ mất thời gian để trình bày hơn là thời gian suy nghĩ .",0,UIT-VSFC test,gold,"không nên đánh_giá tập_trung vào một bài thi cuối kỳ duy_nhất , chia thành nhiều phần doubledot 60 kiến_thức ai doubledot trong đó có_thể kiểm_tra giấy như hiện_nay bài_tập lớn 40 một đồ_án vận_dụng trí_tuệ nhân_tạo ai bài thi cuối kỳ không đảm_bảo đánh_giá đúng chất_lượng sinh_viên doubledot đề_thi cho những câu dễ , chỉ mất thời_gian để trình_bày hơn là thời_gian suy_nghĩ ."
+em mong giờ lên lớp có những niềm vui hơn .,0,UIT-VSFC test,gold,em mong giờ lên_lớp có những niềm vui hơn .
+hay lan man dạy những thứ không cần thiết .,0,UIT-VSFC test,gold,hay lan_man dạy những thứ không cần_thiết .
+giảng dạy hơi dài dòng lan man dẫn đến khó hiểu .,0,UIT-VSFC test,gold,giảng_dạy hơi dài dòng lan_man dẫn đến khó hiểu .
+cách truyền đạt hơi khó hiểu .,0,UIT-VSFC test,gold,cách truyền_đạt hơi khó hiểu .
+"thầy có dặn nên up lên youtube , nhưng do mạng nhà yếu nên em nén lại up lên mediafire thì bị trừ điểm .",0,UIT-VSFC test,gold,"thầy có dặn nên up lên youtube , nhưng do mạng nhà_yếu nên em nén lại up lên mediafire thì bị trừ điểm ."
+giáo viên không lên lớp .,0,UIT-VSFC test,gold,giáo_viên không lên lớp .
+đây là một môn học khó nhưng mà chất lượng slide bài giảng khá kém .,0,UIT-VSFC test,gold,đây là một môn_học khó nhưng_mà chất_lượng slide bài giảng khá kém .
+cô nên tập trung vào việc giảng dạy hơn là dành 5 - 15 phút để hỏi từng từ tiếng anh trong slide .,0,UIT-VSFC test,gold,cô nên tập_trung vào việc giảng_dạy hơn là dành 5 15 phút để hỏi từng từ tiếng anh trong slide .
+thấy giảng bài hơi nhanh .,0,UIT-VSFC test,gold,thấy giảng bài hơi nhanh .
+tránh trường hợp sử dụng phòng wzjwz136 vì phòng này rất nhỏ không đảm bảo để cho việc thực hành .,0,UIT-VSFC test,gold,tránh trường_hợp sử_dụng phòng wzjwz136 vì phòng này rất nhỏ không đảm_bảo để cho việc thực_hành .
+"bám quá nhiều vào giáo trình , cần giảng nhiều hơn các ví dụ như vậy sinh viên mới dễ ứng dụng .",0,UIT-VSFC test,gold,"bám quá nhiều vào giáo_trình , cần giảng nhiều hơn các ví_dụ như_vậy sinh_viên mới dễ ứng_dụng ."
+"thầy làm việc không hề có kế hoạch , cho sinh viên quá nhiều bài tập có khi lên tới 36 bài trên một tuần với 34 sinh viên rồi lại bảo "" các em còn học mấy môn khác nữa mà "" .",0,UIT-VSFC test,gold,"thầy làm_việc không hề có kế_hoạch , cho sinh_viên quá nhiều bài_tập có_khi lên tới 36 bài trên một tuần với 34 sinh_viên rồi lại bảo các em còn học mấy môn khác nữa mà ."
+chấm điểm hơi khó .,0,UIT-VSFC test,gold,chấm điểm hơi khó .
+phòng thực hành cần có một số nâng cấp nhỏ về phần mềm lập trình để sinh viên cảm thấy hứng thú hơn để đến học .,0,UIT-VSFC test,gold,phòng thực_hành cần có một_số nâng_cấp nhỏ về phần_mềm lập_trình để sinh_viên cảm_thấy hứng_thú hơn để đến học .
+giảng viên gần như không có mặt ở lớp .,0,UIT-VSFC test,gold,giảng_viên gần như không có_mặt ở lớp .
+thêm bài tập minh họa trong thực hành .,0,UIT-VSFC test,gold,thêm bài_tập minh_họa trong thực_hành .
+cần thêm nhiều tiết học hơn .,0,UIT-VSFC test,gold,cần thêm nhiều tiết_học hơn .
+giảng dạy chán cách truyền đạt kiến thức không phù hợp cho lắm .,0,UIT-VSFC test,gold,giảng_dạy chán cách truyền_đạt kiến_thức không phù_hợp cho lắm .
+"giảng viên đứng lớp không đều , lúc dạy lúc nghỉ , giảng viên không đến lớp để dạy không thông báo cho sinh viên , phòng đào tạo cũng không thông báo !",0,UIT-VSFC test,gold,"giảng_viên đứng_lớp không đều , lúc dạy lúc nghỉ , giảng_viên không đến lớp để dạy không thông_báo cho sinh_viên , phòng đào_tạo cũng không thông_báo !"
+"giảng viên cần sự dụng máy chiếu , không nên ghi bảng quá nhiều làm mất thời gian , bài tập có thể đưa lớp trưởng để photo ra , không vần chép lên bảng gây mất thời gian .",0,UIT-VSFC test,gold,"giảng_viên cần sự_dụng máy_chiếu , không nên ghi bảng quá nhiều làm mất thời_gian , bài_tập có_thể đưa lớp trưởng để photo ra , không vần chép lên bảng gây mất thời_gian ."
+làm cho các bạn bị thiệt thòi .,0,UIT-VSFC test,gold,làm cho các bạn bị thiệt_thòi .
+bài tập nên sát với đề thi hơn .,0,UIT-VSFC test,gold,bài_tập nên sát với đề_thi hơn .
+giảng viên cung cấp nhiều tài liệu nhưng lại không có hiệu quả .,0,UIT-VSFC test,gold,giảng_viên cung_cấp nhiều tài_liệu nhưng lại không có hiệu_quả .
+giáo viên cần nhiệt tình hơn trong giảng dạy và giờ nên lớp .,0,UIT-VSFC test,gold,giáo_viên cần nhiệt_tình hơn trong giảng_dạy và giờ nên lớp .
+"phòng thực hành wzjwz34 có máy lạnh hư , dẫn tới trong phòng đôi khi rất nóng , phòng có trang bị bảng sử dụng bút lông nhưng bút lông luôn hết mực khi giảng viên cần sử dụng gây khó khăn trong việc hướng dẫn của giảng viên .",0,UIT-VSFC test,gold,"phòng thực_hành wzjwz34 có máy_lạnh hư , dẫn tới trong phòng đôi_khi rất nóng , phòng có trang_bị bảng sử_dụng bút_lông nhưng bút_lông luôn hết_mực khi giảng_viên cần sử_dụng gây khó_khăn trong việc hướng_dẫn của giảng_viên ."
+môn này em học tệ nên không có ý kiến .,0,UIT-VSFC test,gold,môn này em học_tệ nên không có ý_kiến .
+"cá nhân em nhận thấy cô wzjwz9 đảm bảo giờ dạy trên lớp , hoàn thành chương trình đúng tiến độ , nhưng phương pháp sư phạm của cô chưa được tốt lắm .",0,UIT-VSFC test,gold,"cá_nhân em nhận thấy cô wzjwz9 đảm_bảo giờ dạy trên lớp , hoàn_thành chương_trình đúng tiến_độ , nhưng phương_pháp sư_phạm của cô chưa được tốt lắm ."
+"máy tính thực hành quá tệ , cần được trang bị mới hơn .",0,UIT-VSFC test,gold,"máy_tính thực_hành quá tệ , cần được trang_bị mới hơn ."
+thầy nên giảng chậm hơn va cho slide bài giảng .,0,UIT-VSFC test,gold,thầy nên giảng chậm hơn va cho slide bài giảng .
+em hy vọng thầy sẽ cho nhiều bài tập hơn .,0,UIT-VSFC test,gold,em hy_vọng thầy sẽ cho nhiều bài_tập hơn .
+quá kém .,0,UIT-VSFC test,gold,quá kém .
+"bỏ phần thuyết trình giữa kỳ đi , chẳng ai để ý cái đó cả !",0,UIT-VSFC test,gold,"bỏ phần thuyết_trình giữa kỳ đi , chẳng ai để_ý cái đó cả !"
+"học xong môn này , em không có thêm một chút kiến thức nào về môn điện tử cũng như cách vận dụng những gì đã học vào thực tế .",0,UIT-VSFC test,gold,"học xong môn này , em không có thêm một_chút kiến_thức nào về môn điện_tử cũng như cách vận_dụng những gì đã học vào thực_tế ."
+cơ sở vật chất máy tính trường cần được nâng cấp .,0,UIT-VSFC test,gold,cơ_sở_vật_chất máy_tính trường cần được nâng_cấp .
+học sinh chưa thật sự đạt được kiến thức đầy đủ .,0,UIT-VSFC test,gold,học_sinh chưa thật_sự đạt được kiến_thức đầy_đủ .
+"em nghĩ chỉ cần thi là đủ , chứ em đi học mấy lần , mà thấy thầy có dạy gì đâu .",0,UIT-VSFC test,gold,"em nghĩ chỉ cần thi là đủ , chứ em đi học mấy lần , mà thấy thầy có dạy gì đâu ."
+môn học cần vận dụng tối đa giữa lý thuyết và thực hành .,0,UIT-VSFC test,gold,môn_học cần vận_dụng tối_đa giữa lý_thuyết và thực_hành .
+một số nội dung giảng viên giảng khá nhanh .,0,UIT-VSFC test,gold,một_số nội_dung giảng_viên giảng khá nhanh .
+cần hướng dẫn sinh viên nhiều hơn .,0,UIT-VSFC test,gold,cần hướng_dẫn sinh_viên nhiều hơn .
+"cách dạy , giọng nói buồn ngủ , không truyền đạt hết được kiến thức .",0,UIT-VSFC test,gold,"cách dạy , giọng nói buồn_ngủ , không truyền_đạt hết được kiến_thức ."
+"giảng viên dạy nhanh các ngữ pháp , nhưng cần phải upload tài liệu lên moodle , vì giảng viên giảng bài quá nhanh nên sinh viên không theo kịp .",0,UIT-VSFC test,gold,"giảng_viên dạy nhanh các ngữ_pháp , nhưng cần phải upload tài_liệu lên moodle , vì giảng_viên giảng bài quá nhanh nên sinh_viên không theo kịp ."
+giảng viên không lên lớp .,0,UIT-VSFC test,gold,giảng_viên không lên lớp .
+bài tập cho hơi khó .,0,UIT-VSFC test,gold,bài_tập cho hơi khó .
+không đáp ứng đủ số buổi học .,0,UIT-VSFC test,gold,không đáp_ứng đủ số buổi học .
+máy chiếu hơi mờ .,0,UIT-VSFC test,gold,máy chiếu hơi mờ .
+rất thất vọng !,0,UIT-VSFC test,gold,rất thất_vọng !
+cập nhật thông tin môn học trên courses .,0,UIT-VSFC test,gold,cập_nhật thông_tin môn_học trên courses .
+không dạy lướt và áp dụng những phần chưa học vào tiết học hiện tại .,0,UIT-VSFC test,gold,không dạy lướt và áp_dụng những phần chưa học vào tiết_học hiện_tại .
+thầy còn hay đi muộn .,0,UIT-VSFC test,gold,thầy còn hay đi muộn .
+chỉ cần cho bài tập qua web môn học sinh viên sẽ làm .,1,UIT-VSFC test,gold,chỉ cần cho bài_tập qua web môn_học sinh_viên sẽ làm .
+em không có ý kiến gì .,1,UIT-VSFC test,gold,em không có ý_kiến gì .
+quá nhiều kiến thức cần nắm nhưng thời gian có hạn .,1,UIT-VSFC test,gold,quá nhiều kiến_thức cần nắm nhưng thời_gian có_hạn .
+thầy dạy đủ nội dung bài học .,1,UIT-VSFC test,gold,thầy dạy đủ nội_dung bài_học .
+"em được biết đây là kỳ dạy cuối cùng của thầy nên em chúc thầy sức khỏe dồi dào , gia đình hạnh phúc .",1,UIT-VSFC test,gold,"em được biết đây là kỳ_dạy cuối_cùng của thầy nên em chúc thầy sức khỏe dồi_dào , gia_đình hạnh_phúc ."
+phương pháp dạy học .,1,UIT-VSFC test,gold,phương_pháp dạy_học .
+tạm .,1,UIT-VSFC test,gold,tạm .
+thầy dạy tạm ổn .,1,UIT-VSFC test,gold,thầy dạy tạm ổn .
+cũng được .,1,UIT-VSFC test,gold,cũng được .
+chỉ cần cho bài tập rồi làm nộp .,1,UIT-VSFC test,gold,chỉ cần cho bài_tập rồi làm nộp .
+đó là ý kiến cá nhân của em về giảng viên môn anh văn 2 này .,1,UIT-VSFC test,gold,đó là ý_kiến cá_nhân của em về giảng_viên môn anh văn 2 này .
+khi được đề cập thì thầy cho đó là mục tiêu cho các bạn tự tìm hiểu nhằm phát huy tốt nhất tư duy .,1,UIT-VSFC test,gold,khi được đề_cập thì thầy cho đó là mục_tiêu cho các bạn tự tìm_hiểu nhằm phát_huy tốt nhất tư_duy .
+bài tập đầy đủ .,1,UIT-VSFC test,gold,bài_tập đầy_đủ .
+trao đổi nhóm .,1,UIT-VSFC test,gold,trao_đổi nhóm .
+không ý kiến .,1,UIT-VSFC test,gold,không ý_kiến .
+em không có ý kiến gì về cách giảng dạy của giảng viên .,1,UIT-VSFC test,gold,em không có ý_kiến gì về cách giảng_dạy của giảng_viên .
+cách giảng dạy của giáo viên .,1,UIT-VSFC test,gold,cách giảng_dạy của giáo_viên .
+giảng dạy theo phương pháp hoạt động nhóm .,1,UIT-VSFC test,gold,giảng_dạy theo phương_pháp hoạt_động nhóm .
+môn học này chất lượng bình thường .,1,UIT-VSFC test,gold,môn_học này chất_lượng bình_thường .
+không điểm danh .,1,UIT-VSFC test,gold,không điểm_danh .
+với lại đặc thù sinh viên trường em nó khác cô ạ .,1,UIT-VSFC test,gold,với_lại đặc_thù sinh_viên trường em nó khác cô ạ .
+ngoài ra còn nhiều kiến thức ngoài .,1,UIT-VSFC test,gold,ngoài_ra còn nhiều kiến_thức ngoài .
+làm việc nhóm .,1,UIT-VSFC test,gold,làm_việc nhóm .
+kỹ những chương cuối .,1,UIT-VSFC test,gold,kỹ những chương cuối .
+nhiều ví dụ .,1,UIT-VSFC test,gold,nhiều ví_dụ .
+nhiệt tình giải đáp thắc mắc của sinh viên .,2,UIT-VSFC test,gold,nhiệt_tình giải_đáp thắc_mắc của sinh_viên .
+thầy luôn lắng nghe tụi em và giải thích mọi thắc mắc cách rõ ràng .,2,UIT-VSFC test,gold,thầy luôn lắng_nghe tụi em và giải_thích mọi thắc_mắc cách rõ_ràng .
+giảng viên truyền đạt rất tốt .,2,UIT-VSFC test,gold,giảng_viên truyền_đạt rất tốt .
+"giảng viên nhiệt tình , cho nhiều bài tập .",2,UIT-VSFC test,gold,"giảng_viên nhiệt_tình , cho nhiều bài_tập ."
+"thầy giảng dạy nhiệt tình , tận tụy hết mình vì công việc .",2,UIT-VSFC test,gold,"thầy giảng_dạy nhiệt_tình , tận tụy hết_mình vì công_việc ."
+"giảng viên giảng dạy nhiệt tình , lên lớp đúng giờ .",2,UIT-VSFC test,gold,"giảng_viên giảng_dạy nhiệt_tình , lên_lớp đúng giờ ."
+"giảng viên nhiệt tình , cho bài tập đa dạng , và hướng dẫn nhiệt tình .",2,UIT-VSFC test,gold,"giảng_viên nhiệt_tình , cho bài_tập đa_dạng , và hướng_dẫn nhiệt_tình ."
+cảm thấy cô rất nhiệt tình làm việc theo nhóm hiệu quả .,2,UIT-VSFC test,gold,cảm_thấy cô rất nhiệt_tình làm_việc theo nhóm hiệu_quả .
+"thầy vui tính , dạy kỹ .",2,UIT-VSFC test,gold,"thầy vui_tính , dạy kỹ ."
+"cô rất có tâm , tận tình , nghiêm túc .",2,UIT-VSFC test,gold,"cô rất có tâm , tận_tình , nghiêm_túc ."
+"cô vui tính , dạy hay , đúng giờ .",2,UIT-VSFC test,gold,"cô vui_tính , dạy hay , đúng giờ ."
+sâu sắc việc làm bài của sinh viên .,2,UIT-VSFC test,gold,sâu_sắc việc_làm bài của sinh_viên .
+học thoải mái không ràng buộc .,2,UIT-VSFC test,gold,học thoải_mái không ràng_buộc .
+cô đẹp colonsmile .,2,UIT-VSFC test,gold,cô đẹp colonsmile .
+"thầy dạy hay , vui tính , thoải mái .",2,UIT-VSFC test,gold,"thầy dạy hay , vui_tính , thoải_mái ."
+"nhiệt tình , tốt bụng , vui tính , hòa nhã .",2,UIT-VSFC test,gold,"nhiệt_tình , tốt_bụng , vui_tính , hòa_nhã ."
+thầy nhiệt tình trả lời thắc mắc của sinh viên .,2,UIT-VSFC test,gold,thầy nhiệt_tình trả_lời thắc_mắc của sinh_viên .
+"giảng viên giảng dạy nhiệt tình , chi tiết , slide bài giảng đầy đủ , ví dụ bài học sinh động , sâu sắc .",2,UIT-VSFC test,gold,"giảng_viên giảng_dạy nhiệt_tình , chi_tiết , slide bài giảng đầy_đủ , ví_dụ bài_học_sinh động , sâu_sắc ."
+lên lớp giảng giải nhiệt tình .,2,UIT-VSFC test,gold,lên lớp giảng_giải nhiệt_tình .
+giảng dạy dễ hiểu .,2,UIT-VSFC test,gold,giảng_dạy dễ hiểu .
+giảng viên truyền đạt kiến thức cho sinh viên tốt .,2,UIT-VSFC test,gold,giảng_viên truyền_đạt kiến_thức cho sinh_viên tốt .
+sử dụng thời gian ở lớp hiệu quả .,2,UIT-VSFC test,gold,sử_dụng thời_gian ở lớp hiệu_quả .
+giảng viên xinh đẹp dạy tốt .,2,UIT-VSFC test,gold,giảng_viên xinh_đẹp dạy tốt .
+"thầy có quá trình quản lý công việc , lịch trình rõ ràng , phù hợp với sinh viên .",2,UIT-VSFC test,gold,"thầy có quá_trình quản_lý công_việc , lịch_trình rõ_ràng , phù_hợp với sinh_viên ."
+phần lớn chỉ là lý thuyết và bài tập .,2,UIT-VSFC test,gold,phần_lớn chỉ là lý_thuyết và bài_tập .
+Hôm nay trời đẹp và rất mát mẻ.,2,custom_comments,team_label,hôm_nay trời đẹp và rất mát_mẻ .
+Mai mình đi làm lúc 8 giờ sáng.,1,custom_comments,team_label,mai mình đi làm lúc 8 giờ sáng .
+Chúc mọi người một ngày vui vẻ và nhiều năng lượng.,2,custom_comments,team_label,chúc mọi người một ngày vui_vẻ và nhiều năng_lượng .
+"Shop giao hàng nhanh, đóng gói cẩn thận, rất đáng tiền.",2,custom_comments,team_label,"shop giao hàng nhanh , đóng_gói cẩn_thận , rất đáng tiền ."
+"Sản phẩm tạm ổn so với giá tiền, giao hơi chậm một chút.",1,custom_comments,team_label,"sản_phẩm tạm ổn so với giá tiền , giao_hơi chậm một_chút ."
+"Áo mặc vừa người, chất vải mát hơn mong đợi.",2,custom_comments,team_label,"áo mặc vừa người , chất vải mát hơn mong_đợi ."
+"Quán này nấu ngon, nhân viên phục vụ dễ thương.",2,custom_comments,team_label,"quán này nấu ngon , nhân_viên phục_vụ dễ_thương ."
+"Món ăn hơi mặn, mong quán điều chỉnh lại gia vị.",1,custom_comments,team_label,"món ăn hơi mặn , mong_quán điều_chỉnh lại gia_vị ."
+"Phim xem cuốn quá, diễn xuất rất tự nhiên.",2,custom_comments,team_label,"phim xem cuốn quá , diễn_xuất rất tự_nhiên ."
+Pin điện thoại dùng được khoảng 1 ngày là hết.,1,custom_comments,team_label,pin điện_thoại dùng được khoảng 1 ngày là hết .
+"Đồ ngu dốt, làm ăn kiểu gì vậy cút đi.",0,custom_comments,team_label,"đồ ngu_dốt , làm_ăn kiểu gì vậy cút đi ."
+"Bọn lừa đảo vô học, biến hết đi cho khuất mắt.",0,custom_comments,team_label,"bọn lừa_đảo vô_học , biến hết đi cho khuất_mắt ."
+vcl bôi cứt mũi,0,VN-HSD test,proxy_toxic,vcl bôi cứt mũi
+á á_dm .,0,VN-HSD test,proxy_toxic,á_á_dm .
+"em nghĩ sặc_khoai chết thì hợp_lý , tổ cha bọn nó",0,VN-HSD test,proxy_toxic,"em nghĩ sặc_khoai chết thì hợp_lý , tổ cha bọn nó"
+vl dấu bé ba,0,VN-HSD test,proxy_toxic,vl dấu bé ba
+nta xạo_lồn hay không kệ mẹ đi . nghe vui_vui giải_trí là được rồi . còn vào khẩu_nghiệp lri cho tội con_cháu,0,VN-HSD test,proxy_toxic,nta xạo_lồn hay không kệ mẹ đi . nghe vui_vui giải_trí là được rồi . còn vào khẩu_nghiệp lri cho tội con_cháu
+lỗ lồồn,0,VN-HSD test,proxy_toxic,lỗ lồồn
+đéo_thể tha_thứ được càng nói càng xạo quần,0,VN-HSD test,proxy_toxic,đéo_thể tha_thứ được càng nói càng xạo quần
+xấu người xấu_nết nhìn là biết cái miệng đẻ ra trước khẩu_nghiệp,0,VN-HSD test,proxy_toxic,xấu người xấu_nết nhìn là biết cái miệng đẻ ra trước khẩu_nghiệp
+phong_cách chịch dở,0,VN-HSD test,proxy_toxic,phong_cách chịch dở
+ai giàu 3 họ . . . . nhìn tởm,0,VN-HSD test,proxy_toxic,ai giàu 3 họ . . . . nhìn tởm
+xao lôn không co_gi vui . . chung ta không nen_xao lon . .,0,VN-HSD test,proxy_toxic,xao lôn không co_gi vui . . chung ta không nen_xao lon . .
+minh_thông có_thể kiêng_bú cu chứ không_thể bớt chuyện cười được,0,VN-HSD test,proxy_toxic,minh_thông có_thể kiêng_bú cu chứ không_thể bớt chuyện cười được
+thôi dmm khỏi làm đi . để dân bọn tao đi ô_tô khách cũng được .,0,VN-HSD test,proxy_toxic,thôi dmm khỏi làm đi . để dân bọn tao đi ô_tô khách cũng được .
+thằng nào không bầu chọn thầy bắn cm hết,0,VN-HSD test,proxy_toxic,thằng nào không bầu chọn thầy bắn cm hết
+đéo còn nời_lào để lói,0,VN-HSD test,proxy_toxic,đéo còn nời_lào để lói
+đkm chúng_nó bán hết rồi còn đâu mà của mình,0,VN-HSD test,proxy_toxic,đkm chúng_nó bán hết rồi còn đâu mà của mình
+ngon mẹ gì mà ăn nhỉ,0,VN-HSD test,proxy_toxic,ngon mẹ gì mà ăn nhỉ
+"bạn nói chỉ được cái đúng , like phát đéo biết mai có bị bọn nó đưa vào tội gì không .",0,VN-HSD test,proxy_toxic,"bạn nói chỉ được cái đúng , like phát đéo biết mai có bị bọn nó đưa vào tội gì không ."
+thề chứ 2 bố_con nhà này ghép mặt nhau là hợp_lí vlone,0,VN-HSD test,proxy_toxic,thề chứ 2 bố_con nhà này ghép mặt nhau là hợp_lí vlone
+tế,0,VN-HSD test,proxy_toxic,tế
+cho xin địa_chỉ . . . tao gửi ít đồ cho thần_tượng của tao . . . nhà mầy chỗ nào cờ hó,0,VN-HSD test,proxy_toxic,cho xin địa_chỉ . . . tao gửi ít đồ cho thần_tượng của tao . . . nhà mầy chỗ nào cờ hó
+"thôi má ơi khổ quá . . . má dạng háng từ vn qua tận bên mĩ , hết quan ta lại tới quan_tây , gái 3 toàn zay hết quá thất_vọng",0,VN-HSD test,proxy_toxic,"thôi má ơi khổ quá . . . má dạng háng từ vn qua tận bên mĩ , hết quan ta lại tới quan_tây , gái 3 toàn zay hết quá thất_vọng"
+cái gì chứ láo_cá và lưu_manh là vc rành rẻ hơn ai hết !,0,VN-HSD test,proxy_toxic,cái gì chứ láo_cá và lưu_manh là vc rành rẻ hơn ai hết !
+"bán hàng vậy_mà cũng có người mua , vì đẹp bất_chấp_nhục . con này về miền bắc vn được đón_tiếp nồng_hậu lắm đây .",0,VN-HSD test,proxy_toxic,"bán hàng vậy_mà cũng có người mua , vì đẹp bất_chấp_nhục . con này về miền bắc vn được đón_tiếp nồng_hậu lắm đây ."
+chị vàng ngọc ít mất dạy hơn chị ba,0,VN-HSD test,proxy_toxic,chị vàng ngọc ít mất dạy hơn chị ba
+ăn nhiều rồi lú nó không có phúc đâu đời cha ăn mặn_đời con khát nước,0,VN-HSD test,proxy_toxic,ăn nhiều rồi lú nó không có phúc đâu đời cha ăn_mặn_đời con khát nước
+mồ tổ cha_mày chứ không tưởng_nhớ . mày không biết xem tin_tức ak,0,VN-HSD test,proxy_toxic,mồ tổ cha_mày chứ không tưởng_nhớ . mày không biết xem tin_tức ak
+"có_thể các bạn chửi chúng_nó là ngu nhưng_mà đó là chúng_nó lo cho con_cháu đấy , có_điều không phải con_cháu các bạn thôi . xong phi_vụ này con_cháu nó đổi màu hộ_chiếu các kiểu hết",0,VN-HSD test,proxy_toxic,"có_thể các bạn chửi chúng_nó là ngu nhưng_mà đó là chúng_nó lo cho con_cháu đấy , có_điều không phải con_cháu các bạn thôi . xong phi_vụ này con_cháu nó đổi màu hộ_chiếu các kiểu hết"
+hải_yến có câu nói là không thích nhìn đéo ai bắt xem,0,VN-HSD test,proxy_toxic,hải_yến có câu nói là không thích nhìn đéo ai bắt xem
+và thằng_cha bảo_mày xuống xe ngay . mất dạy,0,VN-HSD test,proxy_toxic,và thằng_cha bảo_mày xuống xe ngay . mất dạy
+cô ba vàng giả cái cát không .,0,VN-HSD test,proxy_toxic,cô ba vàng giả cái cát không .
+"mày làm như lên cái là hết trộm_cướp ấy , với cái xã_hội này chỉ có_thể hạn_chế thôi là đã mừng rồi nhé",0,VN-HSD test,proxy_toxic,"mày làm như lên cái là hết trộm_cướp ấy , với cái xã_hội này chỉ có_thể hạn_chế thôi là đã mừng rồi nhé"
+ác_quỷ chứ không phải người nữa . đừng coi người nghiện là bệnh_nhân nữa ! đã dính vào ma_túy thì mua_bán và sử_dụng đều là tội_phạm .,0,VN-HSD test,proxy_toxic,ác_quỷ chứ không phải người nữa . đừng coi người nghiện là bệnh_nhân nữa ! đã dính vào ma_túy thì mua_bán và sử_dụng đều là tội_phạm .
+xấu vlol,0,VN-HSD test,proxy_toxic,xấu vlol
+phương thảo_nom có như thằng trẻ trâu ở quê không,0,VN-HSD test,proxy_toxic,phương thảo_nom có như thằng trẻ trâu ở quê không
+30 tháng tù mà tông chết 2 người án quá nhẹ,0,VN-HSD test,proxy_toxic,30 tháng tù mà tông chết 2 người án quá nhẹ
+mình không đồng_tình với mụ này . . nhưng mình lại kết cái câu b không c_đẽ . . . vì mình thấy bọn b không đa_phần sống rất chó . . nên mình cũng rất ghét . . . xin_lỗi những người ít_ỏi b không có đạo_đức nhé . . .,0,VN-HSD test,proxy_toxic,mình không đồng_tình với mụ này . . nhưng mình lại kết cái câu b không c_đẽ . . . vì mình thấy bọn b không đa_phần sống rất chó . . nên mình cũng rất ghét . . . xin_lỗi những người ít_ỏi b không có đạo_đức nhé . . .
+bản_án hơi nặng rồi .,0,VN-HSD test,proxy_toxic,bản_án hơi nặng rồi .
+không chú nào quỳ bố nó xuống_nước cho ổng_dẫm lên lưng bước qua . . . như_vậy có_thể mau lên chức hay sớm được chiếu_cố hơn !_quan nhà_sản có khác . . . bị khuyết_tật !,0,VN-HSD test,proxy_toxic,không chú nào quỳ bố nó xuống_nước cho ổng_dẫm lên lưng bước qua . . . như_vậy có_thể mau lên chức hay sớm được chiếu_cố hơn ! _quan_nhà_sản có khác . . . bị khuyết_tật !
+đọc xong thấy bức_xúc !,0,VN-HSD test,proxy_toxic,đọc xong thấy bức_xúc !
