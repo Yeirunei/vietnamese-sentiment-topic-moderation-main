@@ -1,0 +1,8 @@
+﻿timestamp,text,pred_sentiment,sentiment_conf,pred_moderation,moderation_conf,status
+2026-12-22 15:47:32,"Sản phẩm tạm ổn, dùng hơi chán nhưng cũng chẳng có gì xuất sắc.",Trung tính,0.8097,An toàn,0.6083,reviewed
+2026-12-22 15:47:32,"Nhìn chung ổn áp nhưng bài tập nhiều, khó và hơi quá tải.",Tiêu cực,0.9135,An toàn,0.6314,reviewed
+2026-12-23 20:51:24,"Môn này học chán phát ngán, đi học chỉ thấy phí tiền và tốn thời gian",Tiêu cực,0.8717,An toàn,0.4147,reviewed
+2026-12-23 20:51:24,Thầy dạy cx đc nhg đôi khi nói nhanh quá chả hiểu j cả,Tiêu cực,0.8797,An toàn,0.5339,reviewed
+2026-12-23 20:51:24,"Phòng học mát mẻ lắm, mỗi tội điều hòa hỏng từ đầu kỳ tới giờ chưa sửa",Tiêu cực,0.8653,An toàn,0.6169,reviewed
+2026-12-23 20:51:24,"Ai chấm điểm kiểu vô lý thế không biết, làm ăn thiếu trách nhiệm quá",Tiêu cực,0.6532,An toàn,0.4826,reviewed
+2026-12-23 20:51:24,"Thật sự là ngán lắm rồi, dạy kiểu này thì tự học ở nhà còn hơn",Tiêu cực,0.6532,An toàn,0.4785,reviewed

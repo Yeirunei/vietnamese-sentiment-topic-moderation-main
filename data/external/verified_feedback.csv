@@ -1,0 +1,8 @@
+﻿text,sentiment,moderation,domain,timestamp,source
+"Sản phẩm tạm ổn, dùng hơi chán nhưng cũng chẳng có gì xuất sắc.",1,CLEAN,feedback_nguoi_dung,2026-12-22 15:48:27,streamlit_review
+"Nhìn chung ổn áp nhưng bài tập nhiều, khó và hơi quá tải.",1,CLEAN,feedback_nguoi_dung,2026-12-22 15:48:37,streamlit_review
+"Môn này học chán phát ngán, đi học chỉ thấy phí tiền và tốn thời gian",0,CLEAN,feedback_nguoi_dung,2026-12-23 20:56:56,streamlit_review
+Thầy dạy cx đc nhg đôi khi nói nhanh quá chả hiểu j cả,1,CLEAN,feedback_nguoi_dung,2026-12-23 21:01:15,streamlit_review
+"Phòng học mát mẻ lắm, mỗi tội điều hòa hỏng từ đầu kỳ tới giờ chưa sửa",1,CLEAN,feedback_nguoi_dung,2026-12-23 21:02:05,streamlit_review
+"Ai chấm điểm kiểu vô lý thế không biết, làm ăn thiếu trách nhiệm quá",0,CLEAN,feedback_nguoi_dung,2026-12-23 21:03:27,streamlit_review
+"Thật sự là ngán lắm rồi, dạy kiểu này thì tự học ở nhà còn hơn",0,CLEAN,feedback_nguoi_dung,2026-12-23 21:03:37,streamlit_review
