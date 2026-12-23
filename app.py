@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+from src.self_learning import log_uncertain_sample
 from src.predict import VietnameseAnalyzer
 
 # ==========================================
@@ -64,6 +65,10 @@ if st.button("🔍 Phân tích bình luận", type="primary"):
         with st.spinner("Đang tiền xử lý và phân tích..."):
             result = analyzer.analyze(user_text)
 
+        if "error" not in result:
+            if log_uncertain_sample(result):  # mặc định threshold=0.65
+                st.warning("Độ tin cậy thấp (< 65%): Đã tự động đưa câu này vào hàng đợi duyệt!")
+
         if "error" in result:
             st.error(result["error"])
         else:
@@ -122,9 +127,12 @@ if st.button("Phân tích hàng loạt"):
         st.warning("Vui lòng nhập ít nhất một bình luận!")
     else:
         results = []
+        queued_count = 0
         with st.spinner("Đang phân tích dữ liệu..."):
             for comment in comments:
                 pred = analyzer.analyze(comment)
+                if log_uncertain_sample(pred):
+                    queued_count += 1
                 if "error" not in pred:
                     results.append({
                         "Bình luận gốc": comment,
@@ -149,6 +157,8 @@ if st.button("Phân tích hàng loạt"):
             file_name="vietnamese_nlp_moderation_results.csv",
             mime="text/csv"
         )
+        if queued_count > 0:
+            st.info(f"Đã tự động thêm {queued_count} câu độ tin cậy thấp (< 65%) vào hàng đợi duyệt.")
 
 
 # ==========================================
@@ -160,3 +170,70 @@ st.caption(
     "Vietnamese Sentiment, Topic & Moderation Analysis | "
     "Pipeline: Underthesea Word Segmentation + TF-IDF + Logistic Regression"
 )
+
+import hashlib
+import streamlit as st
+from src.self_learning import(
+    log_uncertain_sample,
+    load_pending_queue,
+    save_verified_feedback,
+    get_feedback_stats,
+    SENTIMENT_OPTIONS,
+    MODERATION_OPTIONS,
+)
+
+st.divider()
+st.subheader("Hàng đợi câu khó (Active Learning)")
+
+stats = get_feedback_stats()
+st.caption(
+    f"Đang chờ duyệt: {stats['pending_uncertain']} câu | "
+    f"Đã xác nhận lưu học lại: {stats['verified_total']} câu"
+)
+
+pending_df = load_pending_queue()
+
+if pending_df.empty:
+    st.info("Hiện không có câu nào đang chờ duyệt.")
+else:
+    for idx, row in pending_df.iterrows():
+        text = str(row["text"])
+        pred_s = str(row["pred_sentiment"])
+        pred_m = str(row["pred_moderation"])
+        row_key = hashlib.md5(text.encode("utf-8")).hexdigest()[:8]
+
+        s_default = SENTIMENT_OPTIONS.index(pred_s) if pred_s in SENTIMENT_OPTIONS else 0
+        m_default = MODERATION_OPTIONS.index(pred_m) if pred_m in MODERATION_OPTIONS else 0
+
+        with st.form(key=f"review_form_{row_key}"):
+            st.markdown(f"**Câu #{idx + 1}:** {text}")
+            st.caption(
+                f"Máy đoán: **{pred_s}** ({row['sentiment_conf']}) | "
+                f"**{pred_m}** ({row['moderation_conf']})"
+            )
+            col1, col2 = st.columns(2)
+            with col1:
+                chosen_s = st.selectbox(
+                    "Cảm xúc đúng",
+                    SENTIMENT_OPTIONS,
+                    index=s_default,
+                    key=f"sent_{row_key}",
+                )
+            with col2:
+                chosen_m = st.selectbox(
+                    "Kiểm duyệt đúng",
+                    MODERATION_OPTIONS,
+                    index=m_default,
+                    key=f"mod_{row_key}",
+                )
+
+            if st.form_submit_button("Lưu & Duyệt câu này"):
+                save_verified_feedback(
+                    text=text,
+                    sentiment_label=chosen_s,
+                    moderation_label=chosen_m,
+                    domain="feedback_nguoi_dung",
+                    source="streamlit_review",
+                )
+                st.success("Đã lưu vào verified_feedback.csv và hoàn tất duyệt!")
+                st.rerun()

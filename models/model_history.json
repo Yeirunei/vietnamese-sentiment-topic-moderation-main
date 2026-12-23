@@ -17,5 +17,62 @@
       "challenger_acc": 0.8299,
       "promoted": true
     }
+  },
+  {
+    "version": 2,
+    "timestamp": "2026-12-21 23:50:05",
+    "feedback_rows": 0,
+    "feedback_weight": 3,
+    "forced": false,
+    "sentiment": {
+      "champion_f1": 0.7289,
+      "challenger_f1": 0.6826,
+      "challenger_acc": 0.6574,
+      "promoted": false
+    },
+    "moderation": {
+      "champion_f1": 0.6016,
+      "challenger_f1": 0.6016,
+      "challenger_acc": 0.8299,
+      "promoted": true
+    }
+  },
+  {
+    "version": 3,
+    "timestamp": "2026-12-22 14:39:34",
+    "feedback_rows": 0,
+    "feedback_weight": 3,
+    "forced": false,
+    "sentiment": {
+      "champion_f1": 0.7289,
+      "challenger_f1": 0.6826,
+      "challenger_acc": 0.6574,
+      "promoted": false
+    },
+    "moderation": {
+      "champion_f1": 0.6016,
+      "challenger_f1": 0.6016,
+      "challenger_acc": 0.8299,
+      "promoted": true
+    }
+  },
+  {
+    "version": 4,
+    "timestamp": "2026-12-23 20:37:56",
+    "feedback_rows": 2,
+    "feedback_weight": 3,
+    "forced": false,
+    "sentiment": {
+      "champion_f1": 0.7275,
+      "challenger_f1": 0.6825,
+      "challenger_acc": 0.6574,
+      "promoted": false
+    },
+    "moderation": {
+      "champion_f1": 0.6016,
+      "challenger_f1": 0.6037,
+      "challenger_acc": 0.8313,
+      "promoted": true
+    }
   }
 ]

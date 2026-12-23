@@ -104,7 +104,7 @@ vietnamese-sentiment-topic-moderation-main/
 Yêu cầu: **Python 3.10+** (đã thử nghiệm trên Python 3.13).
 
 ### 1. Mở đúng thư mục dự án
-
+ 
 ```powershell
 cd "duong-dan-toi\vietnamese-sentiment-topic-moderation-main"
 ```
